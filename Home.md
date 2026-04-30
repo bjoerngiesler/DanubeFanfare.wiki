@@ -15,3 +15,7 @@ on_insert = /insert.wav
 [file_manager]
 ordering = num_al_strict
 ```
+
+## `global` section
+### `bps`
+Sets the 
