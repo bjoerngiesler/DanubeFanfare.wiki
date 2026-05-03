@@ -46,6 +46,12 @@ Filename  |  Upload order  |  orig  |  alnum  |  numal
 hello.wav         2             2        4         8  
 ```
 
+### `monaco` (one out of `off` or `on`)
+Switches Monaco protocol on or off.
+
+### `wifi` (one out of `off` or `on`)
+Switches Wifi on or off.
+
 ## `monaco` section
 ### `mode` (one out of `off`, `station`, `bridge`, default: `off`)
 * `off`: Monaco protocol disabled.
@@ -54,3 +60,9 @@ hello.wav         2             2        4         8
 
 ### `transport` (one out of `espnow`, `bluetooth`, `udp`, default: `espnow`)
 If `mode` is not `off`, this specifies which transport the Monaco protocol runs on: ESPnow, Bluetooth, or UDP over IP.
+
+## `wifi` section
+### `ssid` (string)
+This is the SSID for the network to join or create.
+### `password` (string)
+This is the password for the network to join or create.
