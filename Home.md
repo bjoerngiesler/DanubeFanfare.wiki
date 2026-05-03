@@ -29,6 +29,9 @@ If this is non-empty, the named file will be played when the SD card is inserted
 ### `ignore_dotfiles` (boolean, default: `true`)
 If this is true, files and folders starting with a "." are ignored for all operations triggered by one of the protocols. They can still be used as direct filenames though (so for example `play_on_startup` can refer to a file in a folder starting with ".").
 
+### `ignore_nonnumeric` (boolean, default: `false`)
+If this is true, files and folders that do not start with numeric characters are ignored for all operations triggered by one of the protocols. So `hello.wav` would be ignored, but `1hello.wav` or `007hello.mp3` would not.
+
 ### `file_indexing` (One out of `orig`, `alnum`, `numal`, default: `numal`)
 This setting defines the numbering scheme used to address files on the SD card.
 * `orig`: This is the setting on the original, which uses the FAT file system table without any sorting as an index, so files are numbered in the order they were uploaded to the SD card, without looking at the file name at all. (Depending on the settings of `ignore_dotfiles` and `ignore`, numbering is skipped for ignored files or the actual original behavior is 100% replicated.)
