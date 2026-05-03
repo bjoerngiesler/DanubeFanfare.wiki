@@ -46,10 +46,13 @@ Filename  |  Upload order  |  orig  |  alnum  |  numal
 hello.wav         2             2        4         8  
 ```
 
-### `monaco` (one out of `off` or `on`)
+### `volume` (float from 0 to 1, default: 1)
+Sets the startup volume.
+
+### `monaco` (one out of `off` or `on`, default: `off`)
 Switches Monaco protocol on or off.
 
-### `wifi` (one out of `off` or `on`)
+### `wifi` (one out of `off` or `on`, default: `off`)
 Switches Wifi on or off.
 
 ## `monaco` section
