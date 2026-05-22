@@ -7,5 +7,5 @@ Signal flow is governed / manipulated by the following:
 * The signal generator's input (saw / square / sine) is chosen based on the `waveform` setting in the `[signal_generator]` setting of `config.ini`.
 
 <div align="center">
-![Danube Fanfare Signal Flow](https://github.com/bjoerngiesler/DanubeFanfare/blob/main/doc/StreamSetup.png)
+<img src="https://github.com/bjoerngiesler/DanubeFanfare/blob/main/doc/StreamSetup.png"/> 
 </div>
