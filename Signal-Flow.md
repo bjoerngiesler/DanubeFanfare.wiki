@@ -6,4 +6,6 @@ Signal flow is governed / manipulated by the following:
 * The cat stream switches between decoder and silence streams to continue a signal flow of silence when the decoder is at end (important so that time effects don't break up).
 * The signal generator's input (saw / square / sine) is chosen based on the `waveform` setting in the `[signal_generator]` setting of `config.ini`.
 
+<div align="center">
 ![Danube Fanfare Signal Flow](https://github.com/bjoerngiesler/DanubeFanfare/blob/main/doc/StreamSetup.png)
+</div>
