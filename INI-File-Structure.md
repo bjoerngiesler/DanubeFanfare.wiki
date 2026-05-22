@@ -2,7 +2,8 @@ The module reads an INI file called `config.ini` from the root directory of the 
 
 # Keys and values
 * Each heading line has the form `[heading_name]`.
-* Each non-heading line has the form `key=value`. 
+* Each non-heading line has the form `key=value`.
+* Each valid key has a default value, so no value has to be specified for any key. If you're happy with all of the default settings, you don't need an INI file at all.
 * Spaces are permitted but stripped from the start and end of the key and value strings. So a line `   hello =    all you  people    ` gets parsed into a key of `hello` and a value of `all you  people`. 
 * If you need spaces at the beginning or end of a line, the value can be enclosed by double quotes `"`. So a line `   hello = "   all you  people    "` gets parsed into a key of `hello` and a value of `   all you  people    `, preserving all spaces between the quotes.
 * Lines that start with a `#` or a `;` are ignored as comments.
