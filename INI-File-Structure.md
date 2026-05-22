@@ -104,6 +104,12 @@ The mixer input volume for the signal generator.
 ### `waveform` (one of `sine`, `square`, `sawtooth`)
 The waveform for the signal generator. No PWM yet, sorry @Nick Batt...
 
+## `[wifi]` section
+### `ssid` (string)
+This is the SSID for the network to join or create.
+### `password` (string)
+This is the password for the network to join or create.
+
 ## `[monaco]` section
 ***Please note that this is theoretical, Monaco protocol is not supported yet!***
 
@@ -114,9 +120,3 @@ The waveform for the signal generator. No PWM yet, sorry @Nick Batt...
 
 ### `transport` (one out of `espnow`, `bluetooth`, `udp`, default: `espnow`)
 If `mode` is not `off`, this specifies which transport the Monaco protocol runs on: ESPnow, Bluetooth, or UDP over IP.
-
-## `[wifi]` section
-### `ssid` (string)
-This is the SSID for the network to join or create.
-### `password` (string)
-This is the password for the network to join or create.
