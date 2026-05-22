@@ -1,4 +1,6 @@
-The module reads an INI file called `config.ini` from the root directory of the SD card. This file is ignored in number-of-files requests. It is structured with section headings enclosed in square brackets. There is one special section called `global` that is active before any section heading is encountered. 
+The module reads an INI file called `config.ini` from the root directory of the SD card. This file is ignored in number-of-files requests, so if there is only the INI file in the root of the card, the protocol reports 0 files. 
+
+The INI file is structured with section headings enclosed in square brackets. There is one special section called `global` that is active before any section heading is encountered. 
 
 # Keys and values
 * Each heading line has the form `[heading_name]`.
