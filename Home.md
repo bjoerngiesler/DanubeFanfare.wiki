@@ -6,6 +6,8 @@ This Wiki is the information hub for the Danube Fanfare audio player and control
 * [Signal Flow](https://github.com/bjoerngiesler/DanubeFanfare/wiki/Signal-Flow): Shows a schematic of the player's signal flow.
 * [Console Commands](https://github.com/bjoerngiesler/DanubeFanfare/wiki/Console-Commands): Lists and details the console commands the player understands.
 * [Hardware](https://github.com/bjoerngiesler/DanubeFanfare/wiki/Hardware): TBD, shows a hardware overview and the schematics and build howto for the Danube Fanfare PCB.
+* [Issues](https://github.com/bjoerngiesler/DanubeFanfare/issues): Shows issues that are currently being worked on, and are planned for the future.
+* [Discussions](https://github.com/bjoerngiesler/DanubeFanfare/discussions): Ask questions or engage in discussion here.
 
 # Thanks
 
