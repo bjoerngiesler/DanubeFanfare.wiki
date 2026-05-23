@@ -13,7 +13,12 @@ The other version(s) use a jumper or switch to specify input voltage, and route 
 
 ## Ultrasimple Version
 
-This is just about the simplest version possible that will work on the Bavarian Builders' D-O mainboard, for example. **Note:** Make absolutely sure that the board you are plugging this into supplies 3.3V, not 5V, or the ESP will blow up.
+This is just about the simplest version possible. It can be set up on a piece of protoboard in 10min. It will work on the Bavarian Builders' D-O mainboard, for example, and other boards supplying 3.3V. 
+
+### Notes
+* **Make absolutely sure that the board you are plugging this into supplies 3.3V**, not 5V, or the ESP will blow up.
+* No outputs here, and no level adaption for the BFF's speaker signal either.
+* Proper boards with more features to come.
 
 <center>
   <img src="https://github.com/bjoerngiesler/DanubeFanfare/blob/main/doc/DF%20Ultrasimple.png"</img>
