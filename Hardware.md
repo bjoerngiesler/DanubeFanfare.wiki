@@ -18,3 +18,8 @@ This is just about the simplest version possible that will work on the Bavarian 
 <center>
   <img src="https://github.com/bjoerngiesler/DanubeFanfare/blob/main/doc/DF%20Ultrasimple.png"</img>
 </center>
+
+## Official PCB
+### Power supply selection
+### Output pins
+### Speaker-to-Line conversion
