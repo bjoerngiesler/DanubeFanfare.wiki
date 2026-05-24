@@ -17,7 +17,9 @@ This is just about the simplest version possible. It can be set up on a piece of
 
 ### Notes
 * **Make absolutely sure that the board you are plugging this into supplies 3.3V**, not 5V, or the ESP will blow up.
-* No outputs here, and no level adaption for the BFF's speaker signal either.
+* Essentially, just connect the RX/TX
+pins, GND, 3V3, and a diode from 3V3 to 5V. 
+* No PWM outputs here, and no level adaption for the BFF's speaker signal either.
 * Proper boards with more features to come.
 
 <center>
